@@ -13,8 +13,8 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8371 days**.
 
-And here is a just a random fact -  **In Belgium, 94% of children under the age of fourteen own LEGO products**.
+And here is a just a random fact -  **In 1477, the first diamond engagement ring was given to Mary of Burgundy by Archduke Maximillian of Austria**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 29 Nov, 2026.</sub>
+<sub>Last updated by Github Actions on 30 Nov, 2026.</sub>
