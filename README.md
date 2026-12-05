@@ -13,8 +13,8 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8376 days**.
 
-And here is a just a random fact -  **Ninety-nine percent of pumpkins sold in the United States are for the sole purpose of decoration**.
+And here is a just a random fact -  **Annually, British people eat more than 15 pounds of beans**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 04 Dec, 2026.</sub>
+<sub>Last updated by Github Actions on 05 Dec, 2026.</sub>
