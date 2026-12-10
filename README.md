@@ -11,9 +11,9 @@ Currently, I am studying as a **control and automation engineering** at [Unifei]
 
 I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic technician in Mogi Mirim.
 
-Here is a random fact about me - I have been on this planet for **8381 days**.
+Here is a random fact about me - I have been on this planet for **8382 days**.
 
-And here is a just a random fact -  **There is a town named Dildo in the province of Newfoundland, Canada**.
+And here is a just a random fact -  **There are over 1,800 known species of fleas**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
