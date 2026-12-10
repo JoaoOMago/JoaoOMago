@@ -13,8 +13,8 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8381 days**.
 
-And here is a just a random fact -  **When Burger King introduced the Whopper Sandwich in 1957, it cost only thirty-seven cents**.
+And here is a just a random fact -  **There is a town named Dildo in the province of Newfoundland, Canada**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 09 Dec, 2026.</sub>
+<sub>Last updated by Github Actions on 10 Dec, 2026.</sub>
