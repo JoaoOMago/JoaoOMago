@@ -11,9 +11,9 @@ Currently, I am studying as a **control and automation engineering** at [Unifei]
 
 I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic technician in Mogi Mirim.
 
-Here is a random fact about me - I have been on this planet for **8383 days**.
+Here is a random fact about me - I have been on this planet for **8384 days**.
 
-And here is a just a random fact -  **A rocket-like device can be traced back to Ancient Greece when a flying steam-powered pigeon was built out of wood.**.
+And here is a just a random fact -  **The sun shrinks five feet every hour**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
