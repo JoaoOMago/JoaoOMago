@@ -13,8 +13,8 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8383 days**.
 
-And here is a just a random fact -  **The turkey was once nominated to be the official bird of the United States**.
+And here is a just a random fact -  **A rocket-like device can be traced back to Ancient Greece when a flying steam-powered pigeon was built out of wood.**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 11 Dec, 2026.</sub>
+<sub>Last updated by Github Actions on 12 Dec, 2026.</sub>
