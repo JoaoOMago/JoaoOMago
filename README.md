@@ -11,10 +11,10 @@ Currently, I am studying as a **control and automation engineering** at [Unifei]
 
 I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic technician in Mogi Mirim.
 
-Here is a random fact about me - I have been on this planet for **8385 days**.
+Here is a random fact about me - I have been on this planet for **8386 days**.
 
-And here is a just a random fact -  **When baby sharks are born, they swim away from their mothers right away and are on there own. In fact, their mothers might see them as prey**.
+And here is a just a random fact -  **A surfer once sued another surfer for "stealing his wave." The case was thrown out because the court was unable to put a price on "pain and suffering" endured by the surfer watching someone else ride "his" wave**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 13 Dec, 2026.</sub>
+<sub>Last updated by Github Actions on 14 Dec, 2026.</sub>
