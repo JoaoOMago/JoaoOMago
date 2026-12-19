@@ -13,8 +13,8 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8390 days**.
 
-And here is a just a random fact -  **During a typical human life span, the human heart will beat approximately 2.5 billion times**.
+And here is a just a random fact -  **At one time, Pumpkins were recommended for the removal of freckles and curing snake bites**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 18 Dec, 2026.</sub>
+<sub>Last updated by Github Actions on 19 Dec, 2026.</sub>
