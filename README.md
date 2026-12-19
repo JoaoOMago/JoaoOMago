@@ -13,7 +13,7 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8390 days**.
 
-And here is a just a random fact -  **At one time, Pumpkins were recommended for the removal of freckles and curing snake bites**.
+And here is a just a random fact -  **The most famous movie theatre is the "Chinese Theatre" located in Los Angeles, USA**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
