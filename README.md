@@ -13,7 +13,7 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8395 days**.
 
-And here is a just a random fact -  **The word Spain means "the land of rabbits."**.
+And here is a just a random fact -  **Pigeons can see ultraviolet lights**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
