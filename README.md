@@ -13,8 +13,8 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8396 days**.
 
-And here is a just a random fact -  **After the U.S Civil War, about 33%-50% of all U.S. paper currency in circulation was counterfeit**.
+And here is a just a random fact -  **Castaways Travel, a Houston-area travel agency, offers an all-nude flight to Cancun Mexico. Once the plane reaches cruising altitude, you are allowed to take off all your clothes and roam about the cabin**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 24 Dec, 2026.</sub>
+<sub>Last updated by Github Actions on 25 Dec, 2026.</sub>
