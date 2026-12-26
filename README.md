@@ -13,8 +13,8 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8397 days**.
 
-And here is a just a random fact -  **The American Kestrel hawk weighs only four ounces**.
+And here is a just a random fact -  **Men sweat more than women. This is because women can better regulate the amount of water they lose**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 25 Dec, 2026.</sub>
+<sub>Last updated by Github Actions on 26 Dec, 2026.</sub>
