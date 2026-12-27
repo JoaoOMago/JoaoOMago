@@ -13,8 +13,8 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8398 days**.
 
-And here is a just a random fact -  **Every 238 years, the orbits of Neptune and Pluto change making Neptune at times the farthest planet from the sun**.
+And here is a just a random fact -  **4% of an apples is made up of minerals and vitamins, and over 80% is made up of water**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 26 Dec, 2026.</sub>
+<sub>Last updated by Github Actions on 27 Dec, 2026.</sub>
