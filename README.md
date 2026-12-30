@@ -13,7 +13,7 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8402 days**.
 
-And here is a just a random fact -  **The longest U.S. highway is Route 20, which is over 3,365 miles**.
+And here is a just a random fact -  **Women are twice as likely to be diagnosed with depression than men in the United States**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
