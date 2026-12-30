@@ -13,8 +13,8 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8401 days**.
 
-And here is a just a random fact -  **For the movie "Tootsie" actor Dustin Hoffman thought of the title. His mother used to call him that as a child**.
+And here is a just a random fact -  **Tacoma Narrows Bridge which was located in Washington was nicknamed "Galloping Gertie" because of the unusual way it twisted and swayed with even with the slightest winds when people would drive on it. The bridge collapsed on November 7, 1940, fortunately no humans died, except for a dog**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 29 Dec, 2026.</sub>
+<sub>Last updated by Github Actions on 30 Dec, 2026.</sub>
