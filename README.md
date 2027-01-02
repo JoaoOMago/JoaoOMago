@@ -13,8 +13,8 @@ I did my high school education at ETEC Pedro Ferreira alves as a Mechatronic tec
 
 Here is a random fact about me - I have been on this planet for **8404 days**.
 
-And here is a just a random fact -  **The capital of Vermont, Montpelier is the only state capital in the United States that does not have a McDonalds**.
+And here is a just a random fact -  **Common pesticides such as roach, termite and flea insecticide can be found in the bodies of majority of Americans**.
 
 ![JoãoOMago's GitHub Profile View Count](https://komarev.com/ghpvc/?username=JoaoOMago)
 
-<sub>Last updated by Github Actions on 01 Jan, 2027.</sub>
+<sub>Last updated by Github Actions on 02 Jan, 2027.</sub>
